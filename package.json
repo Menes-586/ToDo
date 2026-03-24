@@ -1,0 +1,16 @@
+{
+  "name": "todo-app-project",
+  "version": "1.0.0",
+  "description": "Simple Todo app for local Docker run and Azure App Service deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
